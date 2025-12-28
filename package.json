@@ -1,0 +1,31 @@
+{
+  "name": "my-plugin",
+  "description": "",
+  "version": "0.1.0",
+  "engines": {
+    "sketch": ">=49.0"
+  },
+  "skpm": {
+    "name": "my-plugin",
+    "manifest": "src/manifest.json",
+    "main": "my-plugin.sketchplugin",
+    "assets": [
+      "assets/**/*"
+    ],
+    "sketch-assets-file": "sketch-assets/icons.sketch"
+  },
+  "scripts": {
+    "build": "skpm-build",
+    "watch": "skpm-build --watch",
+    "start": "skpm-build --watch --run",
+    "postinstall": "npm run build && skpm-link"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.28.4",
+    "@skpm/fs": "^0.2.6",
+    "csv-parser": "^3.2.0"
+  },
+  "devDependencies": {
+    "@skpm/builder": "^0.9.5"
+  }
+}

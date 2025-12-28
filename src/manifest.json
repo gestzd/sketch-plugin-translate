@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/sketch-hq/SketchAPI/develop/docs/sketch-plugin-manifest-schema.json",
+  "icon": "icon.png",
+  "commands": [
+    {
+      "name": "my-command",
+      "identifier": "my-plugin.my-command-identifier",
+      "script": "./my-command.js"
+    },
+    {
+      "name": "my-test-command",
+      "identifier": "my-plugin.my-test-command-identifier",
+      "script": "./my-test-command.js",
+      "handler": "afun"
+    },
+    {
+      "name": "translate",
+      "identifier": "util-translate-identifier",
+      "script": "./my-util.js",
+      "handler":"translate"
+    }
+  ],
+  "menu": {
+    "title": "my-plugin",
+    "items": [
+      "my-plugin.my-command-identifier",
+      "my-plugin.my-test-command-identifier",
+      "util-translate-identifier"
+    ]
+  }
+}
